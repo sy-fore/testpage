@@ -442,11 +442,43 @@ footer,
   outline: none !important;
   box-shadow: none !important;
 }
+  .back-checker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  border: 1px solid #30303B;
+  border-radius: 10px;
+  background: #20202A;
+  color: #F4F3F7;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.back-checker:hover {
+  background: #392333;
+  border-color: #F18AB5;
+  color: #F18AB5;
+}
+
+/* 모바일 */
+@media (max-width: 480px) {
+  .back-checker {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+}
 </style>
 </head>
 <body>
 <header>
   <div class="logo">포카 위시 · 교환 리스트 메이커<span>POCA WISH · TRADE LIST MAKER</span></div>
+  <a href="index.html" class="back-checker">
+  ← 체커로 돌아가기
+</a>
 </header>
 
   
